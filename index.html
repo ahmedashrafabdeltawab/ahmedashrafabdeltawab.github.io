@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -114,7 +114,7 @@ computer vision · AI systems for companies</span>
       <ul class="metrics">
         <li><b>15</b><span>product modules</span></li>
         <li><b>~45K</b><span>lines of Python</span></li>
-        <li><b>350+</b><span>automated tests</span></li>
+        <li><b>310</b><span>automated tests · mypy strict</span></li>
         <li><b>102</b><span>workflow templates · 11 industries</span></li>
       </ul>
       <ul class="bullets">
@@ -122,6 +122,7 @@ computer vision · AI systems for companies</span>
         <li>Tenant isolation enforced by the database: <b>FORCE row-level security</b>.</li>
         <li>Provider-agnostic LLM router across Claude, OpenAI and Gemini, with failover.</li>
         <li><b>n8n</b> as a headless runtime, with WhatsApp, Meta, Google, Microsoft and Shopify integrations.</li>
+        <li>Shipped to the client with a <b>one-click installer</b>, a built-in private LLM (Ollama) and backup/restore.</li>
       </ul>
       <div class="chips"><span>FastAPI</span><span>Next.js 15</span><span>PostgreSQL</span><span>pgvector</span><span>Redis</span><span>Celery</span><span>n8n</span></div>
       <div class="row-btns">
@@ -143,31 +144,32 @@ computer vision · AI systems for companies</span>
   <article class="system reverse reveal">
     <div class="system-info">
       <div class="badge-row"><span class="badge">Delivered</span><span class="badge alt">On-premise · private</span></div>
-      <h3>On-Premise AI Workspace</h3>
-      <p class="lead">A private, local-first AI assistant for a company's own machines. Their data never leaves the building.</p>
-      <ul class="bullets">
-        <li>Chat and <b>document Q&amp;A with citations</b> on a local LLM (Ollama).</li>
-        <li>Generates <b>editable PowerPoint decks</b> and runs data analysis on uploaded files.</li>
-        <li>FastAPI + React, Docker deployment and an automated test suite.</li>
+      <h3>Company AI Studio</h3>
+      <p class="lead">A private AI workspace that runs on the company's own machines and office network. Their drawings, contracts and data never leave the building.</p>
+      <ul class="metrics">
+        <li><b>100%</b><span>on-premise · local LLM</span></li>
+        <li><b>99</b><span>automated tests</span></li>
+        <li><b>1-click</b><span>install · office HTTPS</span></li>
       </ul>
-      <div class="chips"><span>FastAPI</span><span>React</span><span>Ollama</span><span>RAG</span><span>Docker</span></div>
+      <ul class="bullets">
+        <li>Q&amp;A over uploaded documents and the <b>company archive, with citations</b>.</li>
+        <li><b>Local vision search</b> over drawings and renders (bge-m3 + gemma3), plus AutoCAD, Revit and IFC files.</li>
+        <li><b>Accounts with folder-level permissions</b>, access requests and an audit log.</li>
+        <li>Editable PowerPoint generation, data analysis and 200+ specialist assistants.</li>
+      </ul>
+      <div class="chips"><span>FastAPI</span><span>React 19</span><span>Ollama</span><span>RAG</span><span>Vision</span></div>
       <div class="row-btns">
-        <a class="btn ghost" href="https://github.com/ahmedashrafabdeltawab/company-ai-studio" target="_blank" rel="noopener">View on GitHub ↗</a>
+        <a class="btn primary magnetic" href="https://ahmedashrafabdeltawab.github.io/company-ai-studio/" target="_blank" rel="noopener">Open live demo ↗</a>
+        <a class="btn ghost" href="https://github.com/ahmedashrafabdeltawab/company-ai-studio" target="_blank" rel="noopener">Case study</a>
       </div>
     </div>
     <div class="system-visual">
-      <div class="flow tilt">
-        <div class="flow-node">📄 Company docs</div>
-        <div class="flow-line"><i></i></div>
-        <div class="flow-node">🧩 Chunk + embed</div>
-        <div class="flow-line"><i></i></div>
-        <div class="flow-node hl">🧠 Local LLM · Ollama</div>
-        <div class="flow-line"><i></i></div>
-        <div class="flow-split">
-          <div class="flow-node">💬 Answers + citations</div>
-          <div class="flow-node">📊 Slides &amp; analysis</div>
+      <div class="browser tilt">
+        <div class="browser-bar"><i></i><i></i><i></i><span>company-ai-studio · live demo</span></div>
+        <div class="browser-body">
+          <iframe data-src="https://ahmedashrafabdeltawab.github.io/company-ai-studio/" title="Company AI Studio live demo" loading="lazy" tabindex="-1"></iframe>
+          <a class="browser-overlay" href="https://ahmedashrafabdeltawab.github.io/company-ai-studio/" target="_blank" rel="noopener"><span>Open interactive demo ↗</span></a>
         </div>
-        <div class="flow-lock">🔒 runs 100% on-premise</div>
       </div>
     </div>
   </article>
@@ -235,7 +237,7 @@ computer vision · AI systems for companies</span>
       <span class="tl-date">2026 – Present</span>
       <h3>AI Systems Engineer · Freelance</h3>
       <p class="tl-org">Custom AI systems for companies · 2 systems delivered</p>
-      <p>Designed and delivered Mudir OS (multi-tenant AI business operating system) and an on-premise AI workspace.</p>
+      <p>Built and delivered Mudir OS (multi-tenant AI business operating system) and Company AI Studio (private on-premise AI workspace). Both are running at clients, with live public demos.</p>
     </div>
     <div class="tl-item reveal">
       <span class="tl-date">Dec 2025 – Present</span>
@@ -265,8 +267,8 @@ computer vision · AI systems for companies</span>
 
   <div class="awards reveal">
     <div class="award"><span>🏅</span><div><b>Kaggle Notebooks Master</b><p>Ranked 665 of 56,929</p></div></div>
-    <div class="award"><span>🎓</span><div><b>Generative AI Diploma</b><p>Route Academy · 2025</p></div></div>
-    <div class="award"><span>🤖</span><div><b>AI &amp; Machine Learning Diploma</b><p>Route Academy · 2024</p></div></div>
+    <div class="award"><span>🎓</span><div><b>Generative AI Diploma</b><p>Route IT Training Center · Aug 2025</p></div></div>
+    <div class="award"><span>🤖</span><div><b>AI &amp; Machine Learning Diploma</b><p>Route IT Training Center · Apr 2024</p></div></div>
     <div class="award"><span>🏆</span><div><b>Excellent with Honors</b><p>Graduation project · Smart Vision</p></div></div>
   </div>
 </section>
@@ -305,6 +307,6 @@ computer vision · AI systems for companies</span>
   <span class="dim">Hand-built · no framework · hosted on GitHub Pages</span>
 </footer>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
